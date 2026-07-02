@@ -8,8 +8,12 @@
 | Fecha | Junio 2026 |
 | SGBD | SQL Server | 
 
+---
+
 ## 2. Descripción del Sistema
 Controla los pedidos de compras que realizan los clientes sobre los distintos productos en inventario.
+
+---
 
 ## 3. Catálogo de Restricciones
 | Código | Significado |
@@ -18,7 +22,11 @@ Controla los pedidos de compras que realizan los clientes sobre los distintos pr
 | FK | Foreign Key |
 | NN | Not Null |
 
+---
+
 ## 4. Diccionario de Datos 
+
+---
 
 **Tabla:** Cliente
 | Campo | Tipo | Longitud | Restricciones | Descripción |
@@ -53,12 +61,16 @@ Controla los pedidos de compras que realizan los clientes sobre los distintos pr
 | Num_Producto | INT | - | PK, NN | Identificador de catálogo del producto |
 | Precio_de_Producto | DECIMAL | 10,2 | NN | Precio de lista actual |
 
+---
+
 ## 5. Relaciones 
 | Relación | Cardinalidad | Descripción |
 | :--- | :---: | :--- |
 | Cliente -> Pedido | 1:N | Un cliente puede hacer varios pedidos |
 | Pedido -> Detalle_de_Pedido | 1:M | Un pedido tiene uno o más conceptos de artículos |
 | Producto -> Detalle_de_Pedido | 1:N | Un producto aparece en múltiples detalles de pedido |
+
+---
 
 ## 6. Matriz de Claves Foráneas
 | Tabla | Campo FK | Referencia |

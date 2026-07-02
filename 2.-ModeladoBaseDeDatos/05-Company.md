@@ -8,8 +8,12 @@
 | Fecha | Junio 2026 |
 | SGBD | SQL Server | 
 
+---
+
 ## 2. Descripción del Sistema
 Manages corporate resources including multi-department structures, employee assignments, project lines, and dependent tracking.
+
+---
 
 ## 3. Catálogo de Restricciones
 | Código | Significado |
@@ -17,6 +21,8 @@ Manages corporate resources including multi-department structures, employee assi
 | PK | Primary Key |
 | FK | Foreign Key |
 | NN | Not Null |
+
+---
 
 ## 4. Diccionario de Datos 
 

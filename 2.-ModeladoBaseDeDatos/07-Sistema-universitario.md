@@ -8,8 +8,12 @@
 | Fecha | Junio 2026 |
 | SGBD | SQL Server | 
 
+---
+
 ## 2. Descripción del Sistema
 Administración integral que interconecta la gestión de credenciales estudiantiles, teléfonos, cursos asignados, profesores de departamentos y su rol en proyectos específicos.
+
+---
 
 ## 3. Catálogo de Restricciones
 | Código | Significado |
@@ -18,6 +22,8 @@ Administración integral que interconecta la gestión de credenciales estudianti
 | FK | Foreign Key |
 | NN | Not Null |
 | UQ | Unique |
+
+---
 
 ## 4. Diccionario de Datos 
 

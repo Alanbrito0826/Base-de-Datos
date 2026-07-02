@@ -8,8 +8,12 @@
 | Fecha | Junio 2026 |
 | SGBD | SQL Server | 
 
+---
+
 ## 2. Descripción del Sistema
 Mapea la administración laboral de empleados pertenecientes a departamentos, su historial de horas de trabajo en proyectos y sus familiares dependientes.
+
+---
 
 ## 3. Catálogo de Restricciones
 | Código | Significado |
@@ -17,6 +21,8 @@ Mapea la administración laboral de empleados pertenecientes a departamentos, su
 | PK | Primary Key |
 | FK | Foreign Key |
 | NN | Not Null |
+
+---
 
 ## 4. Diccionario de Datos 
 
@@ -78,6 +84,8 @@ Mapea la administración laboral de empleados pertenecientes a departamentos, su
 | Sexo | CHAR | 1 | NN | Sexo del dependiente |
 | Relacion | VARCHAR | 30 | NN | Parentesco familiar |
 
+---
+
 ## 5. Relaciones 
 | Relación | Cardinalidad | Descripción |
 | :--- | :---: | :--- |
@@ -89,6 +97,8 @@ Mapea la administración laboral de empleados pertenecientes a departamentos, su
 | Empleado -> Trabajo_en | 1:N | Los empleados cargan horas a diferentes proyectos |
 | Proyecto -> Trabajo_en | 1:N | Un proyecto aglutina horas de varios colaboradores |
 | Empleado -> Dependiente | 1:N | Un empleado tiene registrados diversos dependientes |
+
+---
 
 ## 6. Matriz de Claves Foráneas
 | Tabla | Campo FK | Referencia |
