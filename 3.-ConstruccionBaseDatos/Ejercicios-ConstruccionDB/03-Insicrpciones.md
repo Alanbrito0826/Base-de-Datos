@@ -45,4 +45,4 @@ CONSTRAINT fk_inscribe_curso
 FOREIGN KEY(clave_materia)
 REFERENCES curso(clave_materia)
 ```
-![Diagrama 2](/img/Construccion/03-Inscripcion.png)
+![Diagrama 2](../img-Construccion/03-Inscripcion.png)
