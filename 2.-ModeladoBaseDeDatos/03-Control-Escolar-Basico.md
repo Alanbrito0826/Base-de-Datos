@@ -63,7 +63,7 @@ Permite realizar el seguimiento de las materias en las que se inscriben los alum
 | Alumno -> Inscribe | 1:N | Un alumno puede inscribir muchas materias |
 | Materia -> Inscribe | 1:N | Una materia puede ser inscrita por muchos alumnos |
 
----
+---s
 
 ## 6. Matriz de Claves Foráneas
 | Tabla | Campo FK | Referencia |
